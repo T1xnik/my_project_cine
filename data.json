@@ -1,0 +1,68 @@
+[
+    {
+        "title": "Clean Code",
+        "author": "Robert C. Martin",
+        "year": 2008,
+        "available": true
+    },
+    {
+        "title": "Fluent Python",
+        "author": "Luciano Ramalho",
+        "year": 2015,
+        "available": false
+    },
+    {
+        "title": "Effective Python",
+        "author": "Brett Slatkin",
+        "year": 2019,
+        "available": true
+    },
+    {
+        "title": "Python Tricks",
+        "author": "Dan Bader",
+        "year": 2017,
+        "available": true
+    },
+    {
+        "title": "The Pragmatic Programmer",
+        "author": "Andrew Hunt",
+        "year": 1999,
+        "available": false
+    },
+    {
+        "title": "Code Complete",
+        "author": "Steve McConnell",
+        "year": 2004,
+        "available": true
+    },
+    {
+        "title": "Design Patterns",
+        "author": "Erich Gamma",
+        "year": 1994,
+        "available": false
+    },
+    {
+        "title": "Refactoring",
+        "author": "Martin Fowler",
+        "year": 2018,
+        "available": true
+    },
+    {
+        "title": "Introduction to Algorithms",
+        "author": "Thomas H. Cormen",
+        "year": 2009,
+        "available": false
+    },
+    {
+        "title": "Automate the Boring Stuff with Python",
+        "author": "Al Sweigart",
+        "year": 2020,
+        "available": true
+    },
+    {
+        "title": "XXX",
+        "author": "XXX",
+        "year": 2023,
+        "available": false
+    }
+]
